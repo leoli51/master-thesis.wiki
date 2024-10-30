@@ -41,7 +41,7 @@ In this paper they deeply explore youtube's watch-next algorithm. Training set a
 Annotated dataset of conspiracy videos available at: https://zenodo.org/records/7539706
 
 **Summary**:
-YOUNICON is a curated dataset of YouTube videos from channels identified as producing conspiracy content by Recfluence. The final result is a set of 3161 videos manually labeled with the positive class (conspiracy theory).
+YOUNICON is a curated dataset of YouTube videos from channels identified as producing conspiracy content by Recfluence. The final result is a set of 3161 videos manually labeled with the positive class (conspiracy theory). The authors downloaded a list of channels (n=1912) with the 'conspiracy' label from the recfluence website. Then they collected the metadata for all videos of these channels with english transcripts, filtering out videos with partial metadata, finally obtaining 596967 videos. They send a first batch of 2200 to be labeled by crowdworkers (Amazon MTurk), then with this first result they finetune a BERT model and assign pseudo labels to all the videos in the dataset. Then they manually label another 1000 videos, pseudo labeled as conspiracy, to obtain a final set of 3161 manually labeled videos.
 
 
 ## A Taxonomy of Online Harm and MLLMs (GPT-4-Turbo) as Alternative Annotators
@@ -53,4 +53,12 @@ YOUNICON is a curated dataset of YouTube videos from channels identified as prod
 - **Dataset**: They build a dataset leveraging three approaches: 1. Keyword-based approach: (keywords n=169) retrieve 50-500 search results per keyword with recency and relevance filters (7:3 ratio). 2. Channel based approach: identify harmful channels (n=100). 3. External dataset integration: YouNiCon and others. For each video 15 image frames (random sample) and 1 thumbnail. Videos where classified by a) GPT-4 Turbo b) Crowdworkers (MTurk) c) domain experts.
 
 **Overlap with our work?**:
-The focus of their work is to measure the performance of MLLMs (GPT 4 Turbo) as alternative annotators for harmful content online. They only focus on GPT 4 Turbo. They focus on multiple harm categories, of which conspiracy theories is only a subcategory of information harms. The focus of our work is different: first, we test different, open source models, second we exploit the model to perform an analysis similar to the one in "A longitudinal analysis of YouTube’s promotion of conspiracy videos". 
+The focus of their work is to measure the performance of MLLMs (GPT 4 Turbo) as alternative annotators for harmful content online. They only focus on GPT 4 Turbo. They focus on multiple harm categories, of which conspiracy theories is only a subcategory of information harms. The focus of our work is different: first, we test different, open source models, second we exploit the model to perform an analysis similar to the one in "A longitudinal analysis of YouTube’s promotion of conspiracy videos".
+
+
+## Correcting misinformation on social media with a  large language model
+
+*Zhou, X., Sharma, A., Zhang, A. X., & Althoff, T. (2024, March 17). Correcting misinformation on social media with a large language model. arXiv.org. https://arxiv.org/abs/2403.11169*
+
+**Summary**:
+TODO: fill in
